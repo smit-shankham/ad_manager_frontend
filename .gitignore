@@ -1,0 +1,32 @@
+# Environment
+.env
+.venv
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.pyc
+__pycache__/
+*.egg-info/
+.DS_Store
+
+# Streamlit
+.streamlit/
+.streamlit/config.toml
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dependencies
+dist/
+build/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
